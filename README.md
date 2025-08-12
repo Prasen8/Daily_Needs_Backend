@@ -120,6 +120,6 @@ backend/
 │── models/        # Mongoose models
 │── routes/        # API routes
 │── server.js      # Main entry point
-│── .env           # Environment variables
+│── .env           # Environment variables 
 
 
